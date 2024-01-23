@@ -1,1 +1,0 @@
-this is the installation page of FastRecruitingApp

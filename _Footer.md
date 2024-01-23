@@ -1,1 +1,1 @@
-[packtpub.com](https://www.packtpub.com) - [GitHub FastRecruitingApp](https://github.com/depiano/FastRecruitingApp)
+[depiano.com](https://www.depiano.com) - [GitHub FastRecruitingApp](https://github.com/depiano/FastRecruitingApp)
